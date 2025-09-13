@@ -1,0 +1,12 @@
+{
+  "name": "desafio-cadastro-cidadao",
+  "version": "1.0.0",
+  "description": "Desafio para Estagiário de TI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/citizenRepository.test.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
